@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Resume Generator</title>
+</head>
+
+<body>
+
+<h1 align="center">Resume Generator</h1>
+
+<br><br><br><br>
+
+<center>
+
+<h2>Enter Your Details</h2>
+
+Name:<br>
+<input type="text" id="name"><br><br>
+
+Email:<br>
+<input type="text" id="email"><br><br>
+
+Phone:<br>
+<input type="text" id="phone"><br><br>
+
+Education:<br>
+<input type="text" id="education"><br><br>
+
+Skills:<br>
+<input type="text" id="skills"><br><br>
+
+<button onclick="generateResume()">Generate Resume</button>
+
+</center>
+
+<script>
+
+function generateResume(){
+
+var name=document.getElementById("name").value;
+var email=document.getElementById("email").value;
+var phone=document.getElementById("phone").value;
+var education=document.getElementById("education").value;
+var skills=document.getElementById("skills").value;
+
+document.body.innerHTML =
+"<h1 align='center'>Digital Resume</h1>" +
+
+"<h2>Personal Details</h2>" +
+"<p><b>Name:</b> "+name+"</p>" +
+"<p><b>Email:</b> "+email+"</p>" +
+"<p><b>Phone:</b> "+phone+"</p>" +
+
+"<h2>Education</h2>" +
+"<p>"+education+"</p>" +
+
+"<h2>Skills</h2>" +
+"<p>"+skills+"</p>" +
+
+"<br><button onclick='window.print()'>Download Resume</button>";
+
+}
+
+</script>
+
+</body>
+</html>
